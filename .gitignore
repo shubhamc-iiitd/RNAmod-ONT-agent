@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Nextflow (when testing against the pipeline from here)
+.nextflow/
+.nextflow.log*
+work/
+results/
+
+# Editors
+.vscode/
+.idea/
